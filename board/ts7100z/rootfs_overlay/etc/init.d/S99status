@@ -9,6 +9,7 @@ case "$1" in
       echo "  IP: $(ip -4 addr show eth0 | awk '/inet / {print $2}')" > /dev/tty1
       echo "  Uptime: $(uptime)" > /dev/tty1
       echo "==================================" > /dev/tty1
+      /usr/bin/fb-demo
     ) &
     ;;
 esac

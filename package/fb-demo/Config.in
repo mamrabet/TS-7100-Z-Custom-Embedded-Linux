@@ -1,0 +1,4 @@
+config BR2_PACKAGE_FB_DEMO
+	bool "fb-demo"
+	help 
+		Demo LCD Screen
